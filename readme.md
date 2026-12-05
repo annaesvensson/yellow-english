@@ -6,7 +6,7 @@ English language. Developed by Anna Svensson.
 
 ## How to install an extension
 
-[Download ZIP file](https://github.com/annaesvensson/yellow-language/raw/main/downloads/english.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
+[Download ZIP file](https://github.com/annaesvensson/yellow-english/archive/refs/heads/main.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
 ## How to customise a language
 
@@ -17,5 +17,3 @@ The default language is defined in file `system/extensions/yellow-system.ini`. A
 ## Acknowledgements
 
 This extension includes contributions by Mark Seuffert. Thank you for a good cooperation.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
