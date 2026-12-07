@@ -1,5 +1,5 @@
 <?php
-// English extension, https://github.com/annaesvensson/yellow-language/tree/main/translations/english
+// English extension, https://github.com/annaesvensson/yellow-english
 
 class YellowEnglish {
     const VERSION = "1.0.5";
