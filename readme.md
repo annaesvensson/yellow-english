@@ -1,6 +1,6 @@
 # English 1.0.5
 
-English language. Developed by Anna Svensson.
+English language. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
