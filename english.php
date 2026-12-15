@@ -2,7 +2,7 @@
 // English extension, https://github.com/annaesvensson/yellow-english
 
 class YellowEnglish {
-    const VERSION = "1.0.5";
+    const VERSION = "1.0.6";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -44,7 +44,6 @@ class YellowEnglish {
             "ContactStatusInvalid: Please enter a valid email.",
             "ContactStatusReview: Please remove links from the message.",
             "ContactStatusDone: You have sent an email. Thank you!",
-            "CopenhagenDescription: Copenhagen is a beautiful theme. Extension for Yellow.",
             "CoreDescription: Core functionality of your website. Extension for Yellow.",
             "CoreNavigation: Main",
             "CorePagination: Page",
@@ -213,14 +212,12 @@ class YellowEnglish {
             "EditMenuLogout: Logout",
             "EditYellowUrl: https://github.com/annaesvensson/yellow",
             "EditYellowHelpUrl: https://mayberg.se/yellow-content-management-system",
-            "EmojiDescription: Lots and lots of emoji. Extension for Yellow.",
             "EnglishDescription: English language. Extension for Yellow.",
             "FeedDescription: Feed with recent changes. Extension for Yellow.",
             "FrenchDescription: French language. Extension for Yellow.",
             "GalleryDescription: Image gallery with popup. Extension for Yellow.",
             "GenerateDescription: Generate a static website. Extension for Yellow.",
             "GermanDescription: German language. Extension for Yellow.",
-            "HelpDescription: Documentation of the basics. Extension for Yellow.",
             "HighlightDescription: Highlight code blocks. Extension for Yellow.",
             "HungarianDescription: Hungarian language. Extension for Yellow.",
             "IconDescription: Icons and symbols. Extension for Yellow.",
@@ -236,7 +233,7 @@ class YellowEnglish {
             "InstallExtensionWiki: Small wiki",
             "InstallButton: Install",
             "InstallHomeTitle: Home",
-            "InstallHomeText: [image photo.jpg Example rounded]\\n\\n[edit - You can edit this page] or use a text editor. [Get help](https://mayberg.se/yellow-content-management-system).",
+            "InstallHomeText: [image photo.jpg Example]\\n\\n[edit - You can edit this page] or use a text editor.",
             "InstallDefaultTitle: Page",
             "InstallDefaultText: This is a new page.",
             "InstallBlogTitle: Blog page",
