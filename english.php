@@ -2,7 +2,7 @@
 // English extension, https://github.com/annaesvensson/yellow-english
 
 class YellowEnglish {
-    const VERSION = "1.0.6";
+    const VERSION = "1.0.7";
     public $yellow;         // access to API
     
     // Handle initialisation
@@ -74,6 +74,7 @@ class YellowEnglish {
             "DraftDescription: Support for draft pages. Extension for Yellow.",
             "DraftPageError: Please log in.",
             "EditDescription: Edit your website in a web browser. Extension for Yellow.",
+            "EditDefaultLabel: Edit",
             "EditLoginTitle: Welcome",
             "EditLoginEmail: Email:",
             "EditLoginPassword: Password:",

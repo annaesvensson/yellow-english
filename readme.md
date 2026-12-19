@@ -1,4 +1,4 @@
-# English 1.0.6
+# English 1.0.7
 
 English language. Extension for Yellow. Developed by Anna Svensson.
 
