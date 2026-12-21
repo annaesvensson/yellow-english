@@ -231,6 +231,8 @@ class YellowEnglish {
             "InstallBlogText: This is a new blog page.",
             "InstallWikiTitle: Wiki page",
             "InstallWikiText: This is a new wiki page.",
+            "InstallFooterTitle: Page footer",
+            "InstallFooterText: Copyright © Yellow",
             "InstallExampleImage: This is an example image",
             "ItalianDescription: Italian language. Extension for Yellow.",
             "MaintainDescription: Make, improve and maintain extensions. Extension for Yellow.",
